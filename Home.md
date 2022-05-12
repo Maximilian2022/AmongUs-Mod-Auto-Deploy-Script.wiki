@@ -1,1 +1,1 @@
-Welcome to the AmongUs-Mod-Auto-Deploy-Script wiki!
+https://github.com/Maximilian2022/AmongUs-Mod-Auto-Deploy-Script/wiki/%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E8%AA%AC%E6%98%8E
