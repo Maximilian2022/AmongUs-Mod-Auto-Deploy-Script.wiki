@@ -1,4 +1,5 @@
-・Backupの動作について
+# ・Backupの動作について
+
 Mod用フォルダと同列にBackupフォルダを作成しています
 
 Ex）Mod:"C:\Program Files (x86)\Steam\steamapps\common\Among Us TOR GMH Mod"
@@ -20,7 +21,7 @@ Backupフォルダには、BackupのZIPとその他Parameter保存用ファイ�
 ZIPが存在している場合がある。
 このZIPは仕様変更によりもはや利用価値はないため手動削除推奨。
 
-・Restore動作について
+# ・Restore動作について
 メニューに本体Version選択できる項目を追加している
 基本的には１世代以上戻る必要性を感じていないため、
 現行最新OR１世代前の選択肢となっている
