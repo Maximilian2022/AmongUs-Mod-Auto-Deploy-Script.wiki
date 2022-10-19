@@ -8,7 +8,7 @@
 BatがDesktopに生成される。<br>
 これはBat動作時のログをMod/本体Logから収集し、ユーザーのDirectx情報、Ping/TracertによるNW情報<br>
 Speedtestによる帯域情報を格納する<br>
-Speedtestは初回動作時のみ「Yes」を手動入力しないといけない場合があるので留意すべし<br>
+Speedtestは初回動作時のみ「Yes」を手動入力しないといけないので、別途Powershell等でSpeedtestコマンドを実行し、規約に同意しておく必要があります<br>
 Modでバグ/Errorがあった時はこれをとりあえずたたけば情報とれる、というもの<br>
 Mod製作者に送り付けても取り合ってもらえるかどうかは知らない。<br>
 ・C:\Temp\AUM_Tech
