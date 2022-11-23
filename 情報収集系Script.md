@@ -4,13 +4,14 @@
 ・C:\Temp\AUM_Deploy
 
 # ・Tech Support Log
-最近のVerupでModをScriptでDeployした場合に「StartAmongUsGetLogScript_TOR GMH.bat」のような<br>
-BatがDesktopに生成される。<br>
-これはBat動作時のログをMod/本体Logから収集し、ユーザーのDirectx情報、Ping/TracertによるNW情報<br>
+Modを本ScriptでDeployした場合に「StartAmongUsGetLogScript_NOS.bat」のような<br>
+BatがDesktopに生成されます。<br>
+これはBat動作時のログをMod/本体Logから収集し、ユーザーのDirectX情報、Ping/TracertによるNW情報<br>
 Speedtestによる帯域情報を格納する<br>
-Speedtestは初回動作時のみ「Yes」を手動入力しないといけないので、別途Powershell等でSpeedtestコマンドを実行し、規約に同意しておく必要があります<br>
-Modでバグ/Errorがあった時はこれをとりあえずたたけば情報とれる、というもの<br>
+本Scriptを利用すると、規約に同意したことになりますので留意してください。<br>
+Modでバグ/Errorがあった時はこれをとりあえずたたけば情報とれる、というもの。<br>
 Mod製作者に送り付けても取り合ってもらえるかどうかは知らない。<br>
+また、DirectX情報にはユーザー名等個人情報になりかねないものが入っているかもしれません。<br>
 ・C:\Temp\AUM_Tech
 
 # ・Clean Install Log
