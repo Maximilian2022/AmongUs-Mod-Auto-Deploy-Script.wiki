@@ -8,6 +8,9 @@ Ex）Mod:"C:\Program Files (x86)\Steam\steamapps\common\Among Us NOS Mod"<br>
 Scriptを初回動かしたときに、現行最新のBackupをZIPにして配置する（Steam/Epic 共通）<br>
 Ex）Among Us-20220905-014120-v2022.8.24.zip<br>
 <br>
+Scriptを都度動かしたときに、インストールで選択したModを退避する（Steam/Epic 共通）<br>
+BackupされたModのZIPから生成する機能は現時点では実装予定はない<br>
+<br>
 Steamの場合、戻りたいバージョンのバックアップがない場合に、SteamからDLさせ、ZIPにして配置する<br>
 <br>
 Epicの場合、バックアップがない場合は、戻りたいバージョンのManifestファイルがないとDLできません<br>
