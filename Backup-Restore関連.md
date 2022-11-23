@@ -2,7 +2,7 @@
 現在の仕様として、２つ前までのバージョンに戻れる仕様となっています。<br>
 Mod用フォルダと同列にBackupフォルダを作成しています。<br>
 
-Ex）Mod:"C:\Program Files (x86)\Steam\steamapps\common\Among Us TOR GMH Mod"<br>
+Ex）Mod:"C:\Program Files (x86)\Steam\steamapps\common\Among Us NOS Mod"<br>
 　　Backup:"C:\Program Files (x86)\Steam\steamapps\common\Among Us Backup"<br>
 <br>
 Scriptを初回動かしたときに、現行最新のBackupをZIPにして配置する（Steam/Epic 共通）<br>
