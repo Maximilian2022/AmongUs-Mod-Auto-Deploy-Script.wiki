@@ -16,12 +16,12 @@
 ### 📁 Backup フォルダ内の構造
 ```text
 Among Us Backup/
-├── Among Us-20261011-140000-v2026.9.29.zip  # 日時・バージョン付きバニラ本体バックアップ
+├── Among Us-20261011-140000-v2026.X.X.zip  # 日時・バージョン付きバニラ本体バックアップ
 ├── backuptrack.txt                           # バニラ本体のファイル構成・ハッシュ追跡情報
 ├── backupfn.txt                              # 最新バックアップファイル名記録
 ├── chk202610.txt                             # 月次前提コンポーネント確認済みフラグ
 ├── epic_manifest/                            # (Epic版のみ) 各バージョンの .manifest 保管場所
-│   └── v2026.9.29.manifest
+│   └── v2026.X.X.manifest
 └── <MOD名>/                                  # 各 MOD アセットの退避キャッシュ
     ├── NOS/
     ├── SNR/

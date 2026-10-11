@@ -30,7 +30,6 @@
    - VC Redist (MOD の動作に必要)
    - .NET Framework (Capture の動作に必要)
    - PowerShell 7 (chocolatey)
-   - GMH Webhook
 
 ## 一括インストールのとき
 
@@ -38,4 +37,3 @@
 - WPF GUI 上で「現在処理中の MOD の個別進捗バー」と「全体の完了率バー」がリアルタイムに連動表示されます
 - 各子プロセスの実行ログは `C:\Temp\AUM_Deploy` に MOD ごとに保存され、メイン画面のコンソール欄にもリアルタイム同期されます
 - 全 MOD の導入後に、導入済み MOD の一覧 (Among Us.exe / BepInEx の有無) をログおよび完了画面（ViewComplete）へ出力します
-- 1 MOD あたり約 1.1GB のゲーム本体コピーが作られるため、**C ドライブに 20GB 以上（推奨 25GB〜30GB）の空き** を確保してください
