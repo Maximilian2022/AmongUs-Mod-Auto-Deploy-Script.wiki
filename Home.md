@@ -12,7 +12,7 @@
 | NOS | Nebula on the Ship (Dolly1016) |
 | SNR | SuperNewRoles (ykundesu) |
 | ER | ExtremeRoles (yukieiji) |
-| ER+ES | ExtremeRoles + Submerged |
+| ER+ES | ExtremeRoles + Extreme Skins (yukieiji) |
 | SRA | StellarRolesAU (Mr-Fluuff) |
 | LM | LasMonjas (KiraYamato94) |
 | TOH | TownOfHost (tukasa0001) |
